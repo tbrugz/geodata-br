@@ -64,9 +64,10 @@ Creative Commons [CC0 1.0 Universal](https://creativecommons.org/publicdomain/ze
 
 Projetos relacionados
 --------------------- 
-* https://github.com/fititnt/gis-dataset-brasil
-* https://github.com/carolinabigonha/br-atlas
-* https://github.com/luizpedone/municipal-brazilian-geodata
+* https://github.com/ipea/geobr - geobr: Download Official Spatial Data Sets of Brazil
+* https://github.com/fititnt/gis-dataset-brasil - GIS Dataset Brasil
+* https://github.com/carolinabigonha/br-atlas - Brazil Atlas TopoJSON
+* https://github.com/luizpedone/municipal-brazilian-geodata - Municipal Brazilian Geodata
 
 
 Palavras-chave / Keywords
